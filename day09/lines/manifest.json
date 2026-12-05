@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ko-b1-day09-s01",
+   "ko": "회사 생활은 어때요?",
+   "ar": "الشغل في الشركة إيه أخباره؟",
+   "bytes": 15168
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ko-b1-day09-s02",
+   "ko": "바쁘지만 재미있어요.",
+   "ar": "مشغول بس ممتع",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ko-b1-day09-s03",
+   "ko": "동료들과 사이가 좋아요.",
+   "ar": "علاقتي بالزمايل حلوة",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ko-b1-day09-s04",
+   "ko": "회의가 많아요?",
+   "ar": "الاجتماعات كتير؟",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ko-b1-day09-s05",
+   "ko": "일주일에 두 번 있어요.",
+   "ar": "مرتين في الأسبوع",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ko-b1-day09-s06",
+   "ko": "상사가 어떤 사람이에요?",
+   "ar": "مديرك شخصيته إيه؟",
+   "bytes": 19392
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ko-b1-day09-s07",
+   "ko": "친절하고 이해심이 많아요.",
+   "ar": "طيب ومتفهم",
+   "bytes": 20544
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ko-b1-day09-s08",
+   "ko": "월급은 만족해요?",
+   "ar": "راضي عن المرتب؟",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ko-b1-day09-s09",
+   "ko": "조금 더 받고 싶어요.",
+   "ar": "عايز آخد أكتر شوية",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ko-b1-day09-s10",
+   "ko": "이직할 생각이 있어요?",
+   "ar": "بفكر تغير شغل؟",
+   "bytes": 15552
+  }
+ ]
+}
