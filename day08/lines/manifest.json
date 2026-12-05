@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ko-b1-day08-s01",
+   "ko": "고민이 있어서 왔어요.",
+   "ar": "جيت عشان عندي مشكلة",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ko-b1-day08-s02",
+   "ko": "무슨 고민이세요?",
+   "ar": "المشكلة إيه؟",
+   "bytes": 13632
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ko-b1-day08-s03",
+   "ko": "회사에서 사람들과 어려워요.",
+   "ar": "صعب عليّ أتعامل مع الناس في الشغل",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ko-b1-day08-s04",
+   "ko": "어떤 점이 어려워요?",
+   "ar": "الصعب في إيه؟",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ko-b1-day08-s05",
+   "ko": "제 생각을 말하기가 어려워요.",
+   "ar": "صعب عليّ أقول رأيي",
+   "bytes": 19968
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ko-b1-day08-s06",
+   "ko": "조금씩 연습해 보세요.",
+   "ar": "جرب تتمرن شوية بشوية",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ko-b1-day08-s07",
+   "ko": "실수해도 괜찮아요.",
+   "ar": "لو غلطت مفيش مشكلة",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ko-b1-day08-s08",
+   "ko": "좋은 방법인 것 같아요.",
+   "ar": "دي طريقة حلوة",
+   "bytes": 15168
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ko-b1-day08-s09",
+   "ko": "한번 해 볼게요.",
+   "ar": "هجربها",
+   "bytes": 11904
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ko-b1-day08-s10",
+   "ko": "이야기해서 마음이 편해졌어요.",
+   "ar": "ارتحت لما اتكلمت",
+   "bytes": 20544
+  }
+ ]
+}
