@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ko-b1-day22-s01",
+   "ko": "미안해요. 제가 실수했어요.",
+   "ar": "آسف. أنا غلطت",
+   "bytes": 22272
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ko-b1-day22-s02",
+   "ko": "괜찮아요. 누구나 실수해요.",
+   "ar": "مفيش مشكلة. كلنا بنغلط",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ko-b1-day22-s03",
+   "ko": "다시는 안 그럴게요.",
+   "ar": "مش هيحصل تاني",
+   "bytes": 15744
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ko-b1-day22-s04",
+   "ko": "다음부터 조심하면 돼요.",
+   "ar": "خلي بالك من المرة الجاية",
+   "bytes": 25344
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ko-b1-day22-s05",
+   "ko": "제가 빨리 확인하지 않았어요.",
+   "ar": "أنا مأكدتش بدري",
+   "bytes": 19968
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ko-b1-day22-s06",
+   "ko": "결과가 어떻게 됐어요?",
+   "ar": "النتيجة إيه؟",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ko-b1-day22-s07",
+   "ko": "다행히 큰 문제는 없었어요.",
+   "ar": "الحمد لله مفيش مشكلة كبيرة",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ko-b1-day22-s08",
+   "ko": "앞으로는 확인을 두 번 할게요.",
+   "ar": "من دلوقتي هراجع مرتين",
+   "bytes": 20544
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ko-b1-day22-s09",
+   "ko": "그렇게 하면 좋겠어요.",
+   "ar": "ده هيبقى كويس",
+   "bytes": 12288
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ko-b1-day22-s10",
+   "ko": "이해해 주셔서 감사해요.",
+   "ar": "شكراً إنك فهمت",
+   "bytes": 18432
+  }
+ ]
+}
