@@ -1,0 +1,168 @@
+{
+ "level": "b1",
+ "day": 24,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "ko-b1-day24-s01",
+   "ko": "여권을 잃어버렸어요.",
+   "ar": "ضيّعت الباسبور",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "ko-b1-day24-s02",
+   "ko": "정말요? 언제 잃어버렸어요?",
+   "ar": "بجد؟ ضيعته إمتى؟",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "ko-b1-day24-s03",
+   "ko": "호텔에서 나온 뒤에 없어진 것 같아요.",
+   "ar": "أظن ضاع بعد ما خرجت من الفندق",
+   "bytes": 24192
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "ko-b1-day24-s04",
+   "ko": "가방을 다시 확인해 봤어요?",
+   "ar": "راجعت الشنطة تاني؟",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "ko-b1-day24-s05",
+   "ko": "네, 두 번이나 확인했어요.",
+   "ar": "أيوه، راجعتها مرتين",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "ko-b1-day24-s06",
+   "ko": "경찰서에 신고해야 해요.",
+   "ar": "لازم تبلغ القسم",
+   "bytes": 16512
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "ko-b1-day24-s07",
+   "ko": "어디에 있어요?",
+   "ar": "فين؟",
+   "bytes": 13248
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "ko-b1-day24-s08",
+   "ko": "호텔 근처에 있어요. 같이 갈게요.",
+   "ar": "قريب من الفندق. هروح معاك",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "ko-b1-day24-s09",
+   "ko": "정말 고마워요.",
+   "ar": "شكراً جداً",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "ko-b1-day24-s10",
+   "ko": "대사관에도 연락해야 해요.",
+   "ar": "لازم تكلم السفارة كمان",
+   "bytes": 18432
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "ko-b1-day24-s11",
+   "ko": "전화번호를 알려 줄 수 있어요?",
+   "ar": "ممكن تديني الرقم؟",
+   "bytes": 19968
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "ko-b1-day24-s12",
+   "ko": "제가 찾아 줄게요. 잠깐만 기다리세요.",
+   "ar": "هدور عليه. استنى شوية",
+   "bytes": 23232
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "ko-b1-day24-s13",
+   "ko": "한국어로 말하기가 어려워요.",
+   "ar": "صعب عليّ أتكلم كوري",
+   "bytes": 26112
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "ko-b1-day24-s14",
+   "ko": "제가 통역해 드릴게요.",
+   "ar": "أنا هترجملك",
+   "bytes": 16128
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "ko-b1-day24-s15",
+   "ko": "정말 다행이에요.",
+   "ar": "الحمد لله",
+   "bytes": 14592
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "ko-b1-day24-s16",
+   "ko": "신고서를 먼저 작성하세요.",
+   "ar": "املا البلاغ الأول",
+   "bytes": 20352
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "ko-b1-day24-s17",
+   "ko": "어떻게 쓰는지 모르겠어요.",
+   "ar": "مش عارف أكتبه إزاي",
+   "bytes": 20352
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "ko-b1-day24-s18",
+   "ko": "제가 도와드릴게요.",
+   "ar": "أنا هساعدك",
+   "bytes": 14208
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "ko-b1-day24-s19",
+   "ko": "이번 여행은 잊지 못할 것 같아요.",
+   "ar": "الرحلة دي مش هتتنسى",
+   "bytes": 26304
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "ko-b1-day24-s20",
+   "ko": "좋은 기억만 남기세요.",
+   "ar": "خلي الذكريات الحلوة بس",
+   "bytes": 17088
+  }
+ ]
+}
