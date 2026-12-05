@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ko-b1-day04-s01",
+   "ko": "이 일 좀 도와주실 수 있으세요?",
+   "ar": "ممكن تساعدني في الشغل ده؟",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ko-b1-day04-s02",
+   "ko": "미안하지만 지금은 어려워요.",
+   "ar": "آسف بس دلوقتي صعب",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ko-b1-day04-s03",
+   "ko": "그럼 내일은 가능하세요?",
+   "ar": "طيب بكرة ممكن؟",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ko-b1-day04-s04",
+   "ko": "내일은 시간이 있어요.",
+   "ar": "بكرة عندي وقت",
+   "bytes": 26688
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ko-b1-day04-s05",
+   "ko": "정말 미안한데 못 도와드리겠어요.",
+   "ar": "آسف جداً بس مش هقدر أساعد",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ko-b1-day04-s06",
+   "ko": "괜찮아요. 이해해요.",
+   "ar": "مفيش مشكلة. أنا فاهم",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ko-b1-day04-s07",
+   "ko": "다른 사람에게 물어볼게요.",
+   "ar": "هسأل حد تاني",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ko-b1-day04-s08",
+   "ko": "혹시 시간이 되시면 알려 주세요.",
+   "ar": "لو عندك وقت قولي",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ko-b1-day04-s09",
+   "ko": "부탁이 하나 있어요.",
+   "ar": "عندي طلب",
+   "bytes": 11712
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ko-b1-day04-s10",
+   "ko": "말씀만 하세요.",
+   "ar": "اتكلم بس",
+   "bytes": 14592
+  }
+ ]
+}
