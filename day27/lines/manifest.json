@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ko-b1-day27-s01",
+   "ko": "오늘 태풍이 온대요.",
+   "ar": "بيقولوا في إعصار النهارده",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ko-b1-day27-s02",
+   "ko": "정말요? 조심해야겠어요.",
+   "ar": "بجد؟ لازم ناخد بالنا",
+   "bytes": 23232
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ko-b1-day27-s03",
+   "ko": "외출하지 마세요.",
+   "ar": "متخرجش",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ko-b1-day27-s04",
+   "ko": "창문을 꼭 닫으세요.",
+   "ar": "اقفل الشبابيك",
+   "bytes": 23424
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ko-b1-day27-s05",
+   "ko": "물과 음식을 준비하세요.",
+   "ar": "جهز ميه وأكل",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ko-b1-day27-s06",
+   "ko": "지진이 나면 어떻게 해요?",
+   "ar": "لو حصل زلزال نعمل إيه؟",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ko-b1-day27-s07",
+   "ko": "튼튼한 탁자 아래로 가세요.",
+   "ar": "انزل تحت طرابيزة قوية",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ko-b1-day27-s08",
+   "ko": "엘리베이터를 타지 마세요.",
+   "ar": "متركبش الأسانسير",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ko-b1-day27-s09",
+   "ko": "뉴스를 계속 확인하세요.",
+   "ar": "تابع الأخبار باستمرار",
+   "bytes": 19392
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ko-b1-day27-s10",
+   "ko": "모두 안전하게 지내세요.",
+   "ar": "ربنا يحفظ الجميع",
+   "bytes": 15552
+  }
+ ]
+}
