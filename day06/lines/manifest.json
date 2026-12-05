@@ -1,0 +1,168 @@
+{
+ "level": "b1",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ko-b1-day06-s01",
+   "ko": "여보세요, 저 아흐메드인데요.",
+   "ar": "ألو، أنا أحمد",
+   "bytes": 24384
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ko-b1-day06-s02",
+   "ko": "아, 안녕하세요. 무슨 일이세요?",
+   "ar": "أهلاً. في إيه؟",
+   "bytes": 18624
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ko-b1-day06-s03",
+   "ko": "내일 약속을 바꿀 수 있을까요?",
+   "ar": "ينفع نغير ميعاد بكرة؟",
+   "bytes": 22848
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ko-b1-day06-s04",
+   "ko": "왜요? 무슨 일이 있어요?",
+   "ar": "ليه؟ في حاجة؟",
+   "bytes": 17472
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ko-b1-day06-s05",
+   "ko": "갑자기 회사 일이 생겼어요.",
+   "ar": "حصل شغل فجأة في الشركة",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ko-b1-day06-s06",
+   "ko": "아, 그렇군요. 언제가 좋으세요?",
+   "ar": "آه، تمام. إمتى يناسبك؟",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ko-b1-day06-s07",
+   "ko": "모레 저녁은 어때요?",
+   "ar": "بعد بكرة بالليل إيه رأيك؟",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ko-b1-day06-s08",
+   "ko": "모레는 좀 어려워요.",
+   "ar": "بعد بكرة صعب شوية",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ko-b1-day06-s09",
+   "ko": "그럼 금요일은요?",
+   "ar": "طيب الجمعة؟",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ko-b1-day06-s10",
+   "ko": "금요일 저녁은 괜찮아요.",
+   "ar": "الجمعة بالليل تمام",
+   "bytes": 17472
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "ko-b1-day06-s11",
+   "ko": "몇 시에 만날까요?",
+   "ar": "نتقابل الساعة كام؟",
+   "bytes": 13632
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "ko-b1-day06-s12",
+   "ko": "일곱 시는 어때요?",
+   "ar": "سبعة إيه رأيك؟",
+   "bytes": 13824
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "ko-b1-day06-s13",
+   "ko": "좋아요. 같은 곳에서 만나요.",
+   "ar": "حلو. نتقابل نفس المكان",
+   "bytes": 21312
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "ko-b1-day06-s14",
+   "ko": "네, 그렇게 해요.",
+   "ar": "أيوه، كده تمام",
+   "bytes": 12288
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "ko-b1-day06-s15",
+   "ko": "갑자기 바꿔서 죄송해요.",
+   "ar": "آسف إني غيرت فجأة",
+   "bytes": 21312
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "ko-b1-day06-s16",
+   "ko": "괜찮아요. 이해해요.",
+   "ar": "مفيش مشكلة. فاهمك",
+   "bytes": 15168
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "ko-b1-day06-s17",
+   "ko": "혹시 늦으면 전화할게요.",
+   "ar": "لو اتأخرت هكلمك",
+   "bytes": 17088
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "ko-b1-day06-s18",
+   "ko": "네, 저도 시간 맞춰서 갈게요.",
+   "ar": "أيوه، وأنا هروح في الميعاد",
+   "bytes": 20352
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "ko-b1-day06-s19",
+   "ko": "그럼 금요일에 봐요.",
+   "ar": "طيب نتقابل الجمعة",
+   "bytes": 18048
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "ko-b1-day06-s20",
+   "ko": "네, 좋은 하루 보내세요.",
+   "ar": "أيوه، يوم سعيد",
+   "bytes": 15168
+  }
+ ]
+}

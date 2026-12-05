@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ko-b1-day05-s01",
+   "ko": "그 소식 들었어요?",
+   "ar": "سمعت الخبر ده؟",
+   "bytes": 12672
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ko-b1-day05-s02",
+   "ko": "무슨 소식이요?",
+   "ar": "أنهي خبر؟",
+   "bytes": 11328
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ko-b1-day05-s03",
+   "ko": "김 선생님이 이사한다고 들었어요.",
+   "ar": "سمعت إن مستر كيم هينقل",
+   "bytes": 24768
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ko-b1-day05-s04",
+   "ko": "정말요? 어디로 가요?",
+   "ar": "بجد؟ هينقل فين؟",
+   "bytes": 20544
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ko-b1-day05-s05",
+   "ko": "부산으로 간대요.",
+   "ar": "بيقولوا هيروح بوسان",
+   "bytes": 12864
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ko-b1-day05-s06",
+   "ko": "언제 간대요?",
+   "ar": "بيقولوا هيروح إمتى؟",
+   "bytes": 10944
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ko-b1-day05-s07",
+   "ko": "다음 달에 간다고 해요.",
+   "ar": "بيقول إنه هيروح الشهر الجاي",
+   "bytes": 49344
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ko-b1-day05-s08",
+   "ko": "누구한테 들었어요?",
+   "ar": "سمعت من مين؟",
+   "bytes": 12672
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ko-b1-day05-s09",
+   "ko": "친구한테 들었어요.",
+   "ar": "سمعت من صاحبي",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ko-b1-day05-s10",
+   "ko": "확실한지는 모르겠어요.",
+   "ar": "مش عارف إذا كان أكيد",
+   "bytes": 17664
+  }
+ ]
+}
