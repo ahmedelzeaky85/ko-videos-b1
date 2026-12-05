@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "ko-b1-day15-s01",
+   "ko": "뉴스를 어디에서 봐요?",
+   "ar": "بتتابع الأخبار منين؟",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "ko-b1-day15-s02",
+   "ko": "인터넷으로 봐요.",
+   "ar": "من النت",
+   "bytes": 14784
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "ko-b1-day15-s03",
+   "ko": "신문은 안 읽어요?",
+   "ar": "مش بتقرا الجرانين؟",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "ko-b1-day15-s04",
+   "ko": "가끔 읽어요.",
+   "ar": "أحياناً",
+   "bytes": 14784
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "ko-b1-day15-s05",
+   "ko": "요즘 가짜 뉴스가 많아요.",
+   "ar": "اليومين دول في أخبار كدابة كتير",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "ko-b1-day15-s06",
+   "ko": "확인하고 믿어야 해요.",
+   "ar": "لازم تتأكد قبل ما تصدق",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "ko-b1-day15-s07",
+   "ko": "유튜브를 자주 봐요?",
+   "ar": "بتتفرج على يوتيوب كتير؟",
+   "bytes": 18048
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "ko-b1-day15-s08",
+   "ko": "매일 한 시간쯤 봐요.",
+   "ar": "حوالي ساعة كل يوم",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "ko-b1-day15-s09",
+   "ko": "어떤 채널을 좋아해요?",
+   "ar": "بتحب أنهي قناة؟",
+   "bytes": 16128
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "ko-b1-day15-s10",
+   "ko": "요리 채널을 자주 봐요.",
+   "ar": "بتفرج على قنوات الطبخ",
+   "bytes": 15744
+  }
+ ]
+}
