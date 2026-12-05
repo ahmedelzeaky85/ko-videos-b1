@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "ko-b1-day11-s01",
+   "ko": "여행 준비는 다 했어요?",
+   "ar": "خلصت تجهيزات السفر؟",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "ko-b1-day11-s02",
+   "ko": "거의 다 했어요.",
+   "ar": "خلصت تقريباً",
+   "bytes": 18432
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "ko-b1-day11-s03",
+   "ko": "표는 예약했어요?",
+   "ar": "حجزت التذاكر؟",
+   "bytes": 14208
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "ko-b1-day11-s04",
+   "ko": "네, 어제 예약했어요.",
+   "ar": "أيوه، حجزت امبارح",
+   "bytes": 19392
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "ko-b1-day11-s05",
+   "ko": "짐은 쌌어요?",
+   "ar": "لميت الشنط؟",
+   "bytes": 13824
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "ko-b1-day11-s06",
+   "ko": "아직 안 쌌어요.",
+   "ar": "لسه",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "ko-b1-day11-s07",
+   "ko": "여권은 꼭 챙기세요.",
+   "ar": "خد الباسبور أكيد",
+   "bytes": 18624
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "ko-b1-day11-s08",
+   "ko": "환전은 어디서 해요?",
+   "ar": "أصرف فلوس فين؟",
+   "bytes": 25728
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "ko-b1-day11-s09",
+   "ko": "공항에서 할 수 있어요.",
+   "ar": "تقدر في المطار",
+   "bytes": 15744
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "ko-b1-day11-s10",
+   "ko": "여행 가서 조심하세요.",
+   "ar": "خد بالك في السفر",
+   "bytes": 16704
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "level": "b1",
+ "day": 12,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ko-b1-day12-s01",
+   "ko": "이사 준비는 잘 돼요?",
+   "ar": "تجهيزات النقل ماشية؟",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ko-b1-day12-s02",
+   "ko": "거의 다 했어요. 짐이 많아요.",
+   "ar": "خلصت تقريباً. الشنط كتير",
+   "bytes": 22464
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ko-b1-day12-s03",
+   "ko": "제가 도와줄까요?",
+   "ar": "أساعدك؟",
+   "bytes": 14208
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ko-b1-day12-s04",
+   "ko": "정말요? 그러면 큰 도움이 될 거예요.",
+   "ar": "بجد؟ ده هيساعدني جداً",
+   "bytes": 28992
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ko-b1-day12-s05",
+   "ko": "언제 가면 돼요?",
+   "ar": "أروح إمتى؟",
+   "bytes": 13248
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ko-b1-day12-s06",
+   "ko": "토요일 아침 아홉 시에 어때요?",
+   "ar": "السبت الصبح تسعة إيه رأيك؟",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ko-b1-day12-s07",
+   "ko": "좋아요. 뭘 가져가면 돼요?",
+   "ar": "حلو. أجيب إيه معايا؟",
+   "bytes": 22848
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ko-b1-day12-s08",
+   "ko": "그냥 편한 옷을 입고 오세요.",
+   "ar": "هات هدوم مريحة وخلاص",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ko-b1-day12-s09",
+   "ko": "차가 필요해요?",
+   "ar": "محتاج عربية؟",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ko-b1-day12-s10",
+   "ko": "친구가 트럭을 빌려 줬어요.",
+   "ar": "صاحبي أجرلي عربية نقل",
+   "bytes": 17472
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "ko-b1-day12-s11",
+   "ko": "그럼 짐을 같이 옮겨요.",
+   "ar": "طيب ننقل الشنط مع بعض",
+   "bytes": 20352
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "ko-b1-day12-s12",
+   "ko": "무거운 것은 제가 들게요.",
+   "ar": "التقيل أنا هشيله",
+   "bytes": 18624
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "ko-b1-day12-s13",
+   "ko": "아니에요, 같이 들어요.",
+   "ar": "لأ، نشيله مع بعض",
+   "bytes": 17088
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "ko-b1-day12-s14",
+   "ko": "정말 고마워요.",
+   "ar": "شكراً جداً",
+   "bytes": 13632
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "ko-b1-day12-s15",
+   "ko": "별일 아니에요.",
+   "ar": "ده واجب",
+   "bytes": 14784
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "ko-b1-day12-s16",
+   "ko": "이사 끝나면 제가 밥을 살게요.",
+   "ar": "لما نخلص أنا هعزمك على أكل",
+   "bytes": 19584
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "ko-b1-day12-s17",
+   "ko": "그럼 한국 음식으로 해 주세요.",
+   "ar": "طيب خليها أكل كوري",
+   "bytes": 18048
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "ko-b1-day12-s18",
+   "ko": "좋아요. 맛있는 곳을 알아요.",
+   "ar": "حلو. عارف مكان لذيذ",
+   "bytes": 20352
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "ko-b1-day12-s19",
+   "ko": "토요일에 봐요!",
+   "ar": "نتقابل السبت!",
+   "bytes": 11904
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "ko-b1-day12-s20",
+   "ko": "네, 늦지 마세요.",
+   "ar": "أيوه، متتأخرش",
+   "bytes": 15552
+  }
+ ]
+}
