@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ko-b1-day14-s01",
+   "ko": "요즘 교통이 너무 복잡해요.",
+   "ar": "المرور اليومين دول زحمة جداً",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ko-b1-day14-s02",
+   "ko": "그래서 지하철을 이용해요.",
+   "ar": "عشان كده بستخدم المترو",
+   "bytes": 23808
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ko-b1-day14-s03",
+   "ko": "자전거를 타는 사람이 많아졌어요.",
+   "ar": "ناس كتير بقت بتركب عجلة",
+   "bytes": 30912
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ko-b1-day14-s04",
+   "ko": "환경에도 좋고 건강에도 좋아요.",
+   "ar": "كويس للبيئة وللصحة",
+   "bytes": 23424
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ko-b1-day14-s05",
+   "ko": "분리수거는 어떻게 해요?",
+   "ar": "إعادة التدوير بتتعمل إزاي؟",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ko-b1-day14-s06",
+   "ko": "플라스틱은 따로 버리세요.",
+   "ar": "ارمي البلاستيك لوحده",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ko-b1-day14-s07",
+   "ko": "일회용 컵을 줄여야 해요.",
+   "ar": "لازم نقلل الأكواب اللي بتترمي",
+   "bytes": 23424
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ko-b1-day14-s08",
+   "ko": "작은 노력이 중요해요.",
+   "ar": "المجهود الصغير مهم",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ko-b1-day14-s09",
+   "ko": "저도 시작했어요.",
+   "ar": "أنا كمان بدأت",
+   "bytes": 13824
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ko-b1-day14-s10",
+   "ko": "함께하면 더 좋아요.",
+   "ar": "لو عملناها مع بعض أحسن",
+   "bytes": 29568
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ko-b1-day13-s01",
+   "ko": "요즘 잠을 잘 못 자요.",
+   "ar": "اليومين دول مش بنام كويس",
+   "bytes": 19584
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ko-b1-day13-s02",
+   "ko": "왜 그래요?",
+   "ar": "ليه؟",
+   "bytes": 8832
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ko-b1-day13-s03",
+   "ko": "일이 많아서 스트레스를 받아요.",
+   "ar": "عندي ضغط عشان الشغل كتير",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ko-b1-day13-s04",
+   "ko": "자기 전에 핸드폰을 보지 마세요.",
+   "ar": "متبصش على الموبايل قبل النوم",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ko-b1-day13-s05",
+   "ko": "운동을 규칙적으로 하세요.",
+   "ar": "اتمرن بانتظام",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ko-b1-day13-s06",
+   "ko": "물을 자주 마시는 게 좋아요.",
+   "ar": "اشرب ميه كتير",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ko-b1-day13-s07",
+   "ko": "식사를 거르지 마세요.",
+   "ar": "متسيبش الأكل",
+   "bytes": 15552
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ko-b1-day13-s08",
+   "ko": "술과 담배를 줄이세요.",
+   "ar": "قلل الخمرة والسجاير",
+   "bytes": 15552
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ko-b1-day13-s09",
+   "ko": "조언 감사합니다.",
+   "ar": "شكراً على النصيحة",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ko-b1-day13-s10",
+   "ko": "오늘부터 실천할게요.",
+   "ar": "هبدأ من النهارده",
+   "bytes": 16704
+  }
+ ]
+}
