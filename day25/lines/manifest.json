@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ko-b1-day25-s01",
+   "ko": "면접이 언제예요?",
+   "ar": "المقابلة إمتى؟",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ko-b1-day25-s02",
+   "ko": "다음 주 화요일이에요.",
+   "ar": "الثلاث الجاي",
+   "bytes": 14784
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ko-b1-day25-s03",
+   "ko": "준비는 어떻게 해요?",
+   "ar": "أجهز إزاي؟",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ko-b1-day25-s04",
+   "ko": "회사에 대해 알아보세요.",
+   "ar": "اعرف عن الشركة",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ko-b1-day25-s05",
+   "ko": "자기소개를 연습하세요.",
+   "ar": "اتمرن على تقديم نفسك",
+   "bytes": 13632
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ko-b1-day25-s06",
+   "ko": "긴장돼요.",
+   "ar": "أنا متوتر",
+   "bytes": 9984
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ko-b1-day25-s07",
+   "ko": "긴장하지 마세요. 자연스럽게 하세요.",
+   "ar": "متتوتر. خليك طبيعي",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ko-b1-day25-s08",
+   "ko": "무슨 질문을 하면 좋아요?",
+   "ar": "أسأل إيه؟",
+   "bytes": 18624
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ko-b1-day25-s09",
+   "ko": "업무와 복지에 대해 물어보세요.",
+   "ar": "اسأل عن الشغل والامتيازات",
+   "bytes": 20352
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ko-b1-day25-s10",
+   "ko": "좋은 결과가 있기를 바라요.",
+   "ar": "ربنا يوفقك",
+   "bytes": 20928
+  }
+ ]
+}
