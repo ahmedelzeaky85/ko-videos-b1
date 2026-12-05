@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ko-b1-day19-s01",
+   "ko": "요리를 잘해요?",
+   "ar": "بتعرف تطبخ؟",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ko-b1-day19-s02",
+   "ko": "조금 해요.",
+   "ar": "شوية",
+   "bytes": 12288
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ko-b1-day19-s03",
+   "ko": "한국 음식 중에 뭘 제일 잘해요?",
+   "ar": "أحسن أكلة كورية بتعملها إيه؟",
+   "bytes": 29568
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ko-b1-day19-s04",
+   "ko": "김치찌개를 잘해요.",
+   "ar": "بعمل كيمتشي جيده كويس",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ko-b1-day19-s05",
+   "ko": "요리법을 알려 줄 수 있어요?",
+   "ar": "ممكن تديني الوصفة؟",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ko-b1-day19-s06",
+   "ko": "쉬워요. 먼저 김치를 볶아요.",
+   "ar": "سهلة. الأول حمّر الكيمتشي",
+   "bytes": 23808
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ko-b1-day19-s07",
+   "ko": "그리고 물을 넣어요.",
+   "ar": "وبعدين حط ميه",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ko-b1-day19-s08",
+   "ko": "마지막으로 두부를 넣어요.",
+   "ar": "في الآخر حط التوفو",
+   "bytes": 36672
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ko-b1-day19-s09",
+   "ko": "생각보다 간단하네요.",
+   "ar": "أسهل من اللي توقعته",
+   "bytes": 16128
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ko-b1-day19-s10",
+   "ko": "한번 만들어 보세요.",
+   "ar": "جرب تعملها",
+   "bytes": 13824
+  }
+ ]
+}
