@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "ko-b1-day29-s01",
+   "ko": "B1 과정을 다 배웠어요.",
+   "ar": "خلصنا مستوى B1",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "ko-b1-day29-s02",
+   "ko": "많은 것을 배웠어요.",
+   "ar": "اتعلمنا حاجات كتير",
+   "bytes": 20352
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "ko-b1-day29-s03",
+   "ko": "이유를 말하는 법을 배웠어요.",
+   "ar": "اتعلمنا نقول السبب",
+   "bytes": 19968
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "ko-b1-day29-s04",
+   "ko": "계획을 세우는 법도 배웠어요.",
+   "ar": "واتعلمنا نعمل خطة",
+   "bytes": 15168
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "ko-b1-day29-s05",
+   "ko": "부탁하고 거절하는 말도 알아요.",
+   "ar": "عارفين نطلب ونرفض",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "ko-b1-day29-s06",
+   "ko": "남의 말을 전달할 수 있어요.",
+   "ar": "نعرف ننقل كلام حد",
+   "bytes": 22848
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "ko-b1-day29-s07",
+   "ko": "감정을 표현할 수 있어요.",
+   "ar": "نعرف نعبر عن إحساسنا",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "ko-b1-day29-s08",
+   "ko": "실수하면 사과할 수 있어요.",
+   "ar": "لو غلطنا نعرف نعتذر",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "ko-b1-day29-s09",
+   "ko": "이제 더 자신 있어요.",
+   "ar": "دلوقتي واثق أكتر",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "ko-b1-day29-s10",
+   "ko": "다음 단계에서 또 만나요.",
+   "ar": "نتقابل في المستوى الجاي",
+   "bytes": 19968
+  }
+ ]
+}
