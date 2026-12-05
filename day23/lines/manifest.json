@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ko-b1-day23-s01",
+   "ko": "약속 시간을 바꿀 수 있어요?",
+   "ar": "ينفع نغير ميعاد المقابلة؟",
+   "bytes": 19584
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ko-b1-day23-s02",
+   "ko": "왜 바꾸려고요?",
+   "ar": "عايز تغيره ليه؟",
+   "bytes": 15552
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ko-b1-day23-s03",
+   "ko": "갑자기 일이 생겼어요.",
+   "ar": "حصل شغل فجأة",
+   "bytes": 15552
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ko-b1-day23-s04",
+   "ko": "언제가 좋아요?",
+   "ar": "إمتى يناسبك؟",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ko-b1-day23-s05",
+   "ko": "내일 오후는 어때요?",
+   "ar": "بكرة بعد الضهر إيه رأيك؟",
+   "bytes": 16512
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ko-b1-day23-s06",
+   "ko": "괜찮아요. 그때 만나요.",
+   "ar": "تمام. نتقابل وقتها",
+   "bytes": 19392
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ko-b1-day23-s07",
+   "ko": "늦으면 연락할게요.",
+   "ar": "لو اتأخرت هكلمك",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ko-b1-day23-s08",
+   "ko": "시간에 늦지 마세요.",
+   "ar": "متتأخرش",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ko-b1-day23-s09",
+   "ko": "미리 나갈게요.",
+   "ar": "هخرج بدري",
+   "bytes": 12288
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ko-b1-day23-s10",
+   "ko": "시간 약속을 잘 지키는 게 중요해요.",
+   "ar": "الالتزام بالوقت مهم",
+   "bytes": 26112
+  }
+ ]
+}
