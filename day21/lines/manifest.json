@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ko-b1-day21-s01",
+   "ko": "한국 생활에서 뭐가 달라요?",
+   "ar": "إيه اللي مختلف في العيشة في كوريا؟",
+   "bytes": 39168
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ko-b1-day21-s02",
+   "ko": "시간을 중요하게 생각해요.",
+   "ar": "بيهتموا بالوقت",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ko-b1-day21-s03",
+   "ko": "약속에 늦으면 안 돼요.",
+   "ar": "مينفعش تتأخر على الموعد",
+   "bytes": 18048
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ko-b1-day21-s04",
+   "ko": "이집트에서도 비슷해요.",
+   "ar": "في مصر كمان زي كده",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ko-b1-day21-s05",
+   "ko": "식사할 때 예절이 달라요.",
+   "ar": "آداب الأكل مختلفة",
+   "bytes": 19968
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ko-b1-day21-s06",
+   "ko": "어떤 점이 달라요?",
+   "ar": "إيه المختلف؟",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ko-b1-day21-s07",
+   "ko": "밥그릇을 들지 않아요.",
+   "ar": "مش بيرفعوا طبق الأكل",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ko-b1-day21-s08",
+   "ko": "처음에는 어색했어요.",
+   "ar": "في الأول كان غريب عليّ",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ko-b1-day21-s09",
+   "ko": "지금은 익숙해요.",
+   "ar": "دلوقتي اتعودت",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ko-b1-day21-s10",
+   "ko": "서로 다르니까 재미있어요.",
+   "ar": "الاختلاف هو اللي ممتع",
+   "bytes": 19392
+  }
+ ]
+}
